@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurvivorGPT - Support</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #e0e0e0;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            padding: 40px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        h1 {
+            color: #4fc3f7;
+            margin-bottom: 10px;
+            font-size: 2rem;
+        }
+        .subtitle {
+            color: #888;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #81c784;
+            margin: 30px 0 15px;
+            font-size: 1.3rem;
+        }
+        p, li {
+            margin-bottom: 12px;
+            color: #ccc;
+        }
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        .faq-item {
+            background: rgba(255,255,255,0.03);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 15px;
+        }
+        .faq-question {
+            color: #fff;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .contact-card {
+            background: rgba(79, 195, 247, 0.1);
+            border: 1px solid rgba(79, 195, 247, 0.3);
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 30px;
+            text-align: center;
+        }
+        a { color: #4fc3f7; }
+        .btn {
+            display: inline-block;
+            background: #4fc3f7;
+            color: #000;
+            padding: 12px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 15px;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #888;
+            text-decoration: none;
+        }
+        .back-link:hover { color: #4fc3f7; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Back to Home</a>
+
+        <h1>Support</h1>
+        <p class="subtitle">SurvivorGPT - Help & FAQ</p>
+
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+            <div class="faq-question">How do I download an AI model?</div>
+            <p>When you first open the app, you'll be prompted to download an AI model. Choose between Qwen 1.5B (1.1 GB, faster) or Qwen 7B (3.8 GB, more capable). The download happens once, then the AI works 100% offline.</p>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Why is the AI slow on my device?</div>
+            <p>The AI runs entirely on your device's CPU. Performance varies by device. For best results:</p>
+            <ul>
+                <li>Use the smaller 1.5B model on older devices</li>
+                <li>Close other apps to free up memory</li>
+                <li>Keep your device cool</li>
+            </ul>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Does the app work offline?</div>
+            <p>Yes! After downloading the AI model, everything works 100% offline. The survival cards, AI chat, compass, and GPS all work without internet. Only the map tiles require internet to download (they are cached for offline use).</p>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">How do I calibrate the compass?</div>
+            <p>Move your phone in a figure-8 pattern to calibrate. Make sure you're away from magnetic interference (metal objects, electronics). On iOS, ensure Location Services are enabled.</p>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">The map is slow to load</div>
+            <p>Map tiles are downloaded from OpenStreetMap as you browse. The first time you view an area, it takes a moment to download. Tiles are cached for faster access next time.</p>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">How do I delete my data?</div>
+            <p>All data is stored locally on your device. To delete everything, simply uninstall the app. You can also delete individual chat conversations or the AI model from within the app settings.</p>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Is my data private?</div>
+            <p>Absolutely. SurvivorGPT does not collect or transmit any personal data. Everything stays on your device. We have no servers, no analytics, no tracking. See our <a href="privacy-policy.html">Privacy Policy</a> for details.</p>
+        </div>
+
+        <div class="contact-card">
+            <h2 style="margin-top: 0;">Still need help?</h2>
+            <p>Contact us and we'll get back to you as soon as possible.</p>
+            <a href="mailto:support@survivorgpt.app" class="btn">Email Support</a>
+            <p style="margin-top: 20px; font-size: 0.9rem;">
+                Or open an issue on <a href="https://github.com/slrt4713-cmyk/survivor_app/issues">GitHub</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
