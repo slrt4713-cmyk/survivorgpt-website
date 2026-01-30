@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurvivorGPT - AI Assistant Limitations</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #e0e0e0;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            padding: 40px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        h1 {
+            color: #4fc3f7;
+            margin-bottom: 10px;
+            font-size: 2rem;
+        }
+        .subtitle {
+            color: #888;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #81c784;
+            margin: 30px 0 15px;
+            font-size: 1.3rem;
+        }
+        p, li {
+            margin-bottom: 12px;
+            color: #ccc;
+        }
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        .warning-box {
+            background: rgba(255, 152, 0, 0.15);
+            border-left: 4px solid #ff9800;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 12px 12px 0;
+        }
+        .warning-box h3 {
+            color: #ff9800;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        .info-box {
+            background: rgba(79, 195, 247, 0.1);
+            border-left: 4px solid #4fc3f7;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 12px 12px 0;
+        }
+        .info-box h3 {
+            color: #4fc3f7;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        .success-box {
+            background: rgba(129, 199, 132, 0.1);
+            border-left: 4px solid #81c784;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 12px 12px 0;
+        }
+        .success-box h3 {
+            color: #81c784;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        .model-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        .model-table th, .model-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        .model-table th {
+            color: #4fc3f7;
+            font-weight: 600;
+        }
+        .model-table tr:hover {
+            background: rgba(255,255,255,0.03);
+        }
+        .badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        .badge-limited { background: rgba(255,152,0,0.2); color: #ff9800; }
+        .badge-basic { background: rgba(79,195,247,0.2); color: #4fc3f7; }
+        .badge-moderate { background: rgba(129,199,132,0.2); color: #81c784; }
+        .badge-best { background: rgba(156,39,176,0.2); color: #ce93d8; }
+        a { color: #4fc3f7; }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #888;
+            text-decoration: none;
+        }
+        .back-link:hover { color: #4fc3f7; }
+        .comparison-note {
+            background: rgba(244, 67, 54, 0.15);
+            border: 1px solid rgba(244, 67, 54, 0.3);
+            padding: 20px;
+            border-radius: 12px;
+            margin: 25px 0;
+        }
+        .comparison-note h3 {
+            color: #f44336;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">&larr; Back to Home</a>
+
+        <h1>AI Assistant Limitations</h1>
+        <p class="subtitle">Important information about SurvivorGPT's AI capabilities</p>
+
+        <div class="warning-box">
+            <h3>&#9888; Please Read Before Using</h3>
+            <p>The AI assistant in SurvivorGPT is a <strong>small, local language model</strong> designed to run on your smartphone. It has significant limitations compared to cloud-based AI services. Always verify critical survival information with official sources.</p>
+        </div>
+
+        <h2>What is the AI in SurvivorGPT?</h2>
+        <p>SurvivorGPT includes lightweight AI models that run <strong>100% offline</strong> on your device. These models are:</p>
+        <ul>
+            <li><strong>Compact:</strong> 1-3 billion parameters (vs. 175+ billion for GPT-4)</li>
+            <li><strong>Quantized:</strong> Compressed to fit on mobile devices</li>
+            <li><strong>Local:</strong> No internet required, no data sent externally</li>
+            <li><strong>Limited:</strong> Not as capable as cloud AI services</li>
+        </ul>
+
+        <div class="comparison-note">
+            <h3>&#10060; This is NOT ChatGPT, GPT-4, or Cloud AI</h3>
+            <p>Our local AI models are <strong>fundamentally different</strong> from cloud services like ChatGPT, Claude, or Gemini:</p>
+            <ul>
+                <li>Much smaller (1-3GB vs. hundreds of GB)</li>
+                <li>Fewer parameters (1-3B vs. 175B+)</li>
+                <li>Less training data</li>
+                <li>No real-time knowledge updates</li>
+                <li>Cannot browse the internet</li>
+                <li>More prone to errors and hallucinations</li>
+            </ul>
+        </div>
+
+        <h2>Available Models</h2>
+        <table class="model-table">
+            <thead>
+                <tr>
+                    <th>Model</th>
+                    <th>Size</th>
+                    <th>Parameters</th>
+                    <th>Level</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>LFM 2.5 Thinking</td>
+                    <td>731 MB</td>
+                    <td>~1.2B</td>
+                    <td><span class="badge badge-limited">Limited</span></td>
+                </tr>
+                <tr>
+                    <td>Qwen 2.5 Compact</td>
+                    <td>1.1 GB</td>
+                    <td>~1.5B</td>
+                    <td><span class="badge badge-basic">Basic</span></td>
+                </tr>
+                <tr>
+                    <td>Qwen 2.5 Balanced</td>
+                    <td>1.5 GB</td>
+                    <td>~3B</td>
+                    <td><span class="badge badge-moderate">Moderate</span></td>
+                </tr>
+                <tr>
+                    <td>Qwen 2.5 Pro</td>
+                    <td>2.1 GB</td>
+                    <td>~3B</td>
+                    <td><span class="badge badge-best">Best Available</span></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>What the AI Can Do</h2>
+        <div class="success-box">
+            <h3>&#10003; Good For</h3>
+            <ul>
+                <li>General survival questions and tips</li>
+                <li>Basic how-to explanations</li>
+                <li>Simple recipes and instructions</li>
+                <li>Conversation and brainstorming</li>
+                <li>Quick offline reference</li>
+            </ul>
+        </div>
+
+        <h2>What the AI Cannot Do Reliably</h2>
+        <div class="warning-box">
+            <h3>&#9888; Not Reliable For</h3>
+            <ul>
+                <li><strong>Medical advice:</strong> Never rely on AI for health emergencies</li>
+                <li><strong>Precise measurements:</strong> Dosages, distances, quantities may be wrong</li>
+                <li><strong>Plant/animal identification:</strong> Could be dangerous if wrong</li>
+                <li><strong>Complex calculations:</strong> Math errors are common</li>
+                <li><strong>Current events:</strong> No knowledge after training cutoff</li>
+                <li><strong>Factual accuracy:</strong> May "hallucinate" false information</li>
+            </ul>
+        </div>
+
+        <h2>Best Practices</h2>
+        <div class="info-box">
+            <h3>&#128161; How to Use the AI Safely</h3>
+            <ul>
+                <li><strong>Use the 66 verified survival cards</strong> as your primary source</li>
+                <li><strong>Verify critical information</strong> with official sources</li>
+                <li><strong>Don't trust medical or safety advice</strong> without verification</li>
+                <li><strong>Use the AI for general guidance</strong>, not precise instructions</li>
+                <li><strong>When in doubt, don't trust the AI</strong> - seek professional help</li>
+            </ul>
+        </div>
+
+        <h2>In Case of Emergency</h2>
+        <p>The AI is <strong>not a replacement</strong> for professional help. In emergencies:</p>
+        <ul>
+            <li><strong>USA:</strong> Call 911</li>
+            <li><strong>Europe:</strong> Call 112</li>
+            <li><strong>UK:</strong> Call 999</li>
+            <li><strong>Australia:</strong> Call 000</li>
+        </ul>
+
+        <h2>Why We're Transparent</h2>
+        <p>We believe in honest communication about AI capabilities. Many apps oversell their AI features. We want you to:</p>
+        <ul>
+            <li>Understand exactly what you're getting</li>
+            <li>Use the AI appropriately</li>
+            <li>Stay safe by verifying critical information</li>
+            <li>Appreciate the value of offline AI while knowing its limits</li>
+        </ul>
+
+        <p style="margin-top: 30px; color: #888; font-size: 0.9rem;">
+            Questions? Contact us at <a href="mailto:support@survivorgpt.app">support@survivorgpt.app</a>
+        </p>
+    </div>
+</body>
+</html>
